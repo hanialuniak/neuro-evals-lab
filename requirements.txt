@@ -1,0 +1,10 @@
+inspect-ai
+anthropic
+datasets
+pandas
+matplotlib
+ipykernel
+numpy
+scipy
+tifffile
+pytest
